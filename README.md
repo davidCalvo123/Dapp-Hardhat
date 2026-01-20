@@ -65,11 +65,27 @@ Este enfoque sigue el modelo habitual de las aplicaciones descentralizadas moder
 
 ---
 
-## 🚀 Ejecución del proyecto en local
+## 🚀 Despliegue y ejecución
 
-### 1️⃣ Iniciar la red local Hardhat
-Desde la carpeta `hardhat`:
+El proyecto se ejecuta mediante scripts centralizados definidos en la **raíz del repositorio**, que automatizan el arranque de la red local, el despliegue del contrato y el lanzamiento del frontend.
 
+### 1️⃣ Iniciar la red local Hardha 
+En un primer terminal:
 ```bash
-npm install
-npx hardhat node
+npm run node
+```
+### 2️⃣ Compilar y desplegar el contrato 
+En un segundo terminal:
+```bash
+npm run clean
+npm run compile
+npm run deploy
+npm run cjson
+npm run rellenar
+```
+Estos comandos compilan el contrato, lo despliegan en la red local Hardhat y generan los archivos necesarios para la comunicación con el frontend.
+
+### 3️⃣ Lanzar el frontend
+```bash
+npm start
+```
