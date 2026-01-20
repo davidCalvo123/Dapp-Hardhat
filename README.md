@@ -18,11 +18,11 @@ El objetivo principal del proyecto es **integrar tecnologías Web3 modernas** en
 ## 🧩 Arquitectura del proyecto
 
 El repositorio se divide en dos grandes bloques:
-
+```
 ASIGNATURAFULL/
 ├── dapp/       # Frontend web (Vite + Wagmi)
 └── hardhat/    # Smart contracts y nodo de desarrollo local
-
+```
 ### 🔹 Frontend (`dapp/`)
 - Aplicación web desarrollada con **Vite**
 - Interacción con el contrato inteligente mediante **Wagmi**
