@@ -1,0 +1,19 @@
+{
+  "name": "demo13",
+  "version": "1.0.0",
+  "description": "Scripts por comodidad",
+  "scripts": {
+    "start": "cd dapp ; npm run dev", 
+    "compile": "cd hardhat ; npx hardhat build",
+    "node": "cd hardhat ; npx hardhat node",
+    "deploy": "cd hardhat ; npx hardhat ignition deploy --network localhost ignition/modules/Asignatura.js ",
+    "cjson": "cd hardhat ; npx hardhat run scripts/MakeAsignaturaJson.js", 
+    "rellenar": "cd hardhat ; npx hardhat run --network localhost scripts/rellenar.js",
+    "clean": "cd hardhat ; npx hardhat clean"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+  }
+}
